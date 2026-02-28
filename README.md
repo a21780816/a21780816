@@ -15,7 +15,7 @@
 ## 🧑‍💻 About Me
 
 ```yaml
-name: Aaron (Cheng-Han Yu / 余承翰)
+name: Aaron (Cheng-Han Yu / 游承翰)
 location: Taiwan 🇹🇼
 education: Ming Chi University of Technology (明志科技大學)
 affiliation: National Yang Ming Chiao Tung University (陽明交大) — Project Staff
